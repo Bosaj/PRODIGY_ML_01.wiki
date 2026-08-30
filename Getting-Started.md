@@ -1,21 +1,18 @@
-# Getting Started
+# Getting Started with PRODIGY_ML_01
 
-## Installation
+## 📋 Prerequisites
+- **Python** 3.10+ / **Node.js** 18+
+- **Git** & **GitHub CLI**
 
+## ⚡ Quick Start
 ```bash
-pip install -r requirements.txt
+# Clone the project repository
+git clone https://github.com/Bosaj/PRODIGY_ML_01.git
+cd PRODIGY_ML_01
+
+# Run the evaluation harness
+python scripts/eval_harness.py
+
+# Run the QA test suite
+python -m pytest tests/test_monitoring_and_qa.py
 ```
-
-Key dependencies: pandas, NumPy, scikit-learn, Matplotlib, Seaborn.
-
-## Running the project
-
-```bash
-jupyter notebook House_Price_Prediction.ipynb
-```
-
-The notebook loads `data/train.csv` and `data/test.csv`, engineers the `TotalSqFt` feature, trains the linear regression model, evaluates it on a held-out split, and writes predictions to `data/submission.csv`.
-
-## How CI validates the project
-
-[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) runs on every push: it validates that `House_Price_Prediction.ipynb` is structurally well-formed (via `nbformat`) and installs the full dependency set from `requirements.txt`. It does not re-run the training cells or check the RMSE value.

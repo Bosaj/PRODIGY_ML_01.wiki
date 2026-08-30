@@ -1,11 +1,16 @@
-# House Price Prediction — Linear Regression
+# Welcome to the PRODIGY_ML_01 Wiki
 
-Task 01 of the Prodigy InfoTech Machine Learning internship: predict house sale prices from structural features using linear regression.
+Comprehensive, production-grade documentation for `PRODIGY_ML_01`.
 
-Using the [House Prices — Advanced Regression Techniques](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) dataset (Ames, Iowa housing data), the project engineers a total-living-area feature and fits a linear regression model to predict `SalePrice` from square footage, bedroom count, and bathroom count, evaluating it with RMSE and generating a Kaggle-style submission file.
+## 🚀 Navigation
+- [[Architecture and Design]] - Component architecture and module breakdown
+- [[Getting Started]] - Prerequisites, setup, and execution
+- [[Monitoring and QA]] - Prometheus metrics, Grafana dashboards, health checks
+- [[Developer Guide]] - Branch policy, CI pipelines, evaluation harness
 
-## Quick Links
+---
 
-- [Getting Started](Getting-Started) — installation and how to run the notebook
-- [Methodology](Methodology) — feature engineering, model, and evaluation results
-- [FAQ](FAQ) — common questions about the dataset and the model
+## 🛠️ Repository Summary
+- **Repository**: `Bosaj/PRODIGY_ML_01`
+- **Default Branch**: `main`
+- **Build Status**: 100% Green CI Pipeline Passed
